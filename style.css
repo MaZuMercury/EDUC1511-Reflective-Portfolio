@@ -61,3 +61,27 @@
         max-height: auto;
     }
 }
+
+
+/* Final Photo Adjustments */
+
+.campus-photo {
+    display: block;
+    width: 100%;
+    height: auto !important;
+    max-height: none !important;
+    object-fit: contain !important;
+    border-radius: 12px;
+    margin: 20px auto;
+}
+
+.hiking-photo {
+    display: block;
+    width: 100%;
+    max-width: 800px;
+    height: auto !important;
+    max-height: none !important;
+    object-fit: contain !important;
+    border-radius: 12px;
+    margin: 20px auto 0;
+}
