@@ -68,6 +68,7 @@
 .campus-photo {
     display: block;
     width: 100%;
+    max-width: 650px;
     height: auto !important;
     max-height: none !important;
     object-fit: contain !important;
@@ -78,7 +79,7 @@
 .hiking-photo {
     display: block;
     width: 100%;
-    max-width: 800px;
+    max-width: 450px;
     height: auto !important;
     max-height: none !important;
     object-fit: contain !important;
