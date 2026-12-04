@@ -130,3 +130,59 @@
         margin: 15px auto;
     }
 }
+
+/* Final Reflection Page */
+
+.reflection-content h3 {
+    color: #005035;
+    margin-top: 30px;
+    margin-bottom: 12px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #B3A369;
+}
+
+.reflection-photo {
+    display: block;
+    width: 100%;
+    max-width: 850px;
+    height: auto;
+    border-radius: 12px;
+    margin: 30px auto 0;
+}
+
+.reflection-caption {
+    text-align: center;
+    font-size: 0.9rem;
+    font-style: italic;
+    color: #666;
+    margin: 10px 0 20px;
+}
+
+.reflection-closing {
+    background: #005035;
+    color: white;
+    text-align: center;
+    padding: 35px 25px;
+    border-radius: 12px;
+    margin: 25px 0;
+}
+
+.reflection-closing h2 {
+    color: white;
+    margin-top: 0;
+}
+
+.reflection-closing p {
+    color: #ffffff;
+}
+
+.reflection-closing .button {
+    background: #B3A369;
+    color: #005035;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.reflection-closing .button:hover {
+    background: #d1c49e;
+}
