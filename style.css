@@ -99,3 +99,34 @@
         height: 240px !important;
     }
 }
+
+/* Artifact Page Photography */
+
+.artifact-photo {
+    float: right;
+    display: block;
+    width: 32%;
+    max-width: 260px;
+    height: auto;
+    max-height: 280px;
+    object-fit: contain;
+    border-radius: 10px;
+    margin: 5px 0 15px 25px;
+}
+
+.artifact::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+/* Artifact Photography - Mobile */
+
+@media (max-width: 600px) {
+    .artifact-photo {
+        float: none;
+        width: 80%;
+        max-width: 260px;
+        margin: 15px auto;
+    }
+}
