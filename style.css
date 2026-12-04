@@ -68,21 +68,34 @@
 .campus-photo {
     display: block;
     width: 100%;
-    max-width: 650px;
-    height: auto !important;
+    max-width: 100%;
+    height: 350px !important;
     max-height: none !important;
-    object-fit: contain !important;
+    object-fit: cover !important;
+    object-position: center 60%;
     border-radius: 12px;
     margin: 20px auto;
 }
 
 .hiking-photo {
     display: block;
-    width: 100%;
-    max-width: 450px;
-    height: auto !important;
+    width: 85%;
+    max-width: 850px;
+    height: 300px !important;
     max-height: none !important;
-    object-fit: contain !important;
+    object-fit: cover !important;
+    object-position: center 43%;
     border-radius: 12px;
     margin: 20px auto 0;
+}
+
+@media (max-width: 600px) {
+    .campus-photo {
+        height: 220px !important;
+    }
+
+    .hiking-photo {
+        width: 100%;
+        height: 220px !important;
+    }
 }
